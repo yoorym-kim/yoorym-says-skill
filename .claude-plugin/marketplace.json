@@ -1,0 +1,13 @@
+{
+  "name": "yoorym-says-marketplace",
+  "owner": { "name": "yoorym-kim" },
+  "description": "yoorym-says 자기소개서 플러그인",
+  "plugins": [
+    {
+      "name": "yoorym-says",
+      "source": "./",
+      "description": "내 문체와 실제 경험으로 한국어 자기소개서 답변을 써줘요.",
+      "version": "1.0.0"
+    }
+  ]
+}
