@@ -1,0 +1,8 @@
+# 개인 자료는 커밋하지 않아요
+jasoseo-data/
+voice.md
+experiences.md
+answers.md
+
+__pycache__/
+*.tmp
